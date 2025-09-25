@@ -1,0 +1,31 @@
+{
+  "name": "typescript-crud-app",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/fathima-BS/EmployeeManagement-ts#readme",
+  "bugs": {
+    "url": "https://github.com/fathima-BS/EmployeeManagement-ts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fathima-BS/EmployeeManagement-ts.git"
+  },
+  "license": "ISC",
+  "author": "fathima",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --exec ts-node ./index.ts"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "@types/mongoose": "^5.11.96",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {}
+}
